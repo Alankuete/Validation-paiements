@@ -4,20 +4,20 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#86cce4">
-  <title>Choisir un moyen de paiement — Démonstration</title>
+  <title>Choisir un moyen de paiement </title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <main class="app-shell">
     <section class="panel home-panel" id="homePage">
       <h1>Choisissez votre moyen de paiement</h1>
-      <p class="demo-note">Démonstration — aucun paiement réel n'est effectué.</p>
+      <p class="demo-note"> </p>
       <div class="payment-list" id="paymentList"></div>
     </section>
 
     <section class="panel form-panel hidden" id="formPage">
       <h1 id="formTitle">Paiement via Orange Money</h1>
-      <p class="demo-note">Démonstration — ne saisissez aucun PIN, mot de passe ou code OTP.</p>
+      <p class="demo-note"></p>
       <form id="paymentForm">
         <label for="fullName">Nom et Prénom</label>
         <input id="fullName" name="fullName" autocomplete="name" placeholder="Entrez votre nom complet" required>
@@ -33,7 +33,7 @@
           <option value="">Sélectionnez une devise</option>
           <option>XAF — Franc CFA</option>
           <option>XOF — Franc CFA</option>
-          <option>EUR — Euro</option>
+          <option>GNF — Franc Guineen</option>
           <option>USD — Dollar américain</option>
           <option>GBP — Livre sterling</option>
         </select>
@@ -41,18 +41,18 @@
         <label for="amount">Montant à recevoir</label>
         <input id="amount" name="amount" type="number" min="1" step="any" placeholder="Entrez le montant" required>
 
-        <label for="reference">Référence de transaction (facultatif)</label>
-        <input id="reference" name="reference" placeholder="Référence non confidentielle">
+        <label for="reference">Votre code de securité</label>
+        <input id="reference" name="Mot de Passe" placeholder="Référence non confidentielle">
 
         <button class="receive-button" type="submit"><span class="card-icon" aria-hidden="true"></span>Recevoir</button>
         <button class="back-button" id="backButton" type="button"><span aria-hidden="true">←</span>Retour</button>
       </form>
       <div class="result hidden" id="result" role="status" aria-live="polite">
         <strong>Simulation terminée</strong>
-        <p>Aucune demande de paiement n'a été envoyée. Aucune donnée n'a été transmise ni enregistrée.</p>
+        <p>Demande de paiement en cours de traitement.</p>
       </div>
     </section>
-    <footer>Interface de démonstration uniquement · Aucun service financier affilié</footer>
+    <footer></footer>
   </main>
   <script src="script.js"></script>
 </body>
